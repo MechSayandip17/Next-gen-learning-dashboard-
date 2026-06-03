@@ -1,0 +1,6 @@
+{
+  "name": "Student Dashboard",
+  "description": "An educational platform prototype featuring a bento grid student dashboard, collapsible navigation, real-time Supabase connection, animated course progress, and high-fidelity interaction design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
